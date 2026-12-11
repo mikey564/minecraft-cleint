@@ -17,7 +17,7 @@ public class Esp2D {
     public static boolean begin(DrawContext c) {
         if (mc.gameRenderer == null || mc.player == null) return false;
         Camera camera = mc.gameRenderer.getCamera();
-        cam = camera.getPos();
+        cam = camera.getCameraPos();
         yaw = Math.toRadians(camera.getYaw()); pitch = Math.toRadians(camera.getPitch());
         sw = c.getScaledWindowWidth(); sh = c.getScaledWindowHeight();
         aspect = (double) sw / sh;
