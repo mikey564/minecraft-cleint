@@ -1,7 +1,7 @@
 package dev.cosmic;
 
 import dev.cosmic.gui.ClickGui;
-import dev.cosmic.module.*;
+import dev.cosmic.module.*;import dev.cosmic.module.Module;
 import dev.cosmic.util.ChunkScanner;
 import dev.cosmic.util.KeyUtil;
 import net.fabricmc.api.ClientModInitializer;
