@@ -1,7 +1,7 @@
 package dev.cosmic;
 
 import com.google.gson.*;
-import dev.cosmic.module.*;
+import dev.cosmic.module.*;import dev.cosmic.module.Module;
 import net.fabricmc.loader.api.FabricLoader;
 import org.lwjgl.glfw.GLFW;
 
