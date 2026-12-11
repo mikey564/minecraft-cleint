@@ -1,7 +1,7 @@
 package dev.cosmic.gui;
 
 import dev.cosmic.Config;
-import dev.cosmic.module.*;
+import dev.cosmic.module.*;import dev.cosmic.module.Module;
 import dev.cosmic.util.KeyUtil;
 import net.minecraft.client.gui.Click;
 import net.minecraft.client.gui.DrawContext;
