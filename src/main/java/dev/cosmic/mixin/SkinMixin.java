@@ -4,6 +4,7 @@ import dev.cosmic.module.CustomSkin;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.network.AbstractClientPlayerEntity;
 import net.minecraft.entity.player.SkinTextures;
+import net.minecraft.entity.player.PlayerSkinType;
 import net.minecraft.util.AssetInfo;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
@@ -19,6 +20,5 @@ public class SkinMixin {
         SkinTextures o = cir.getReturnValue();
         cir.setReturnValue(new SkinTextures(new AssetInfo.TextureAssetInfo(CustomSkin.TEX),
                 o.cape(), o.elytra(),
-                CustomSkin.I.slim.on() ? SkinTextures.Model.SLIM : SkinTextures.Model.WIDE, o.secure()));
-    }
+CustomSkin.I.slim.on() ? PlayerSkinType.SLIM : PlayerSkinType.WIDE, o.secure()));    }
 }
