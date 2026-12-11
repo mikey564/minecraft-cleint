@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "dev.cosmic.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["BlockMixin", "CameraMixin", "EntityMixin", "KeyboardInputMixin", "SkyMixin", "SkinMixin",
+             "VelocityMixin", "EntityStatusMixin", "FloatingItemMixin", "MinecraftClientMixin"],
+  "injectors": { "defaultRequire": 0 }
+}
