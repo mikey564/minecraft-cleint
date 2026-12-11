@@ -13,6 +13,5 @@ public class CustomSky extends Module {
     public int rgb() { return (r.i() << 16) | (g.i() << 8) | b.i(); }
 
     @Override public void onTick() {
-        if (forceTime.on()) mc.world.setTimeOfDay((long) time.value);
-    }
+if (forceTime.on()) mc.world.setTime(mc.world.getTime(), (long) time.value, false);    }
 }
